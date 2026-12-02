@@ -10,6 +10,8 @@ I turn everyday problems into working AI tools, run them on my own Raspberry Pi 
 
 ## What I've built
 
+**Full overviews with details: [projects/](projects/README.md)**
+
 | Project | The problem it solves | How AI is used | Stack | Proof |
 |---|---|---|---|---|
 | **Opportunity Tracker** | Missing internships, scholarships and deadlines | Fit scoring plus a local LLM that explains each match | n8n, SQLite, Telegram, LM Studio | 24 workflows, 21 sources, 1,860+ opportunities tracked |
