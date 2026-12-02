@@ -4,9 +4,7 @@
 
 I turn everyday problems into working AI tools, run them on my own Raspberry Pi server, and always start from open source instead of from zero.
 
-> 🔒 My code lives in **private repositories** (they contain server configuration), so this page shows what is inside them. Live demos and screen shares are available on request.
-
-![My private repositories](assets/private-repos.png)
+> 🔒 My projects are **closed source**, so these pages are overviews only. Live demos and screen shares are available on request.
 
 ## What I've built
 
